@@ -28,7 +28,7 @@ app.get('/tasks', async (req, res) => {
 
 // UPDATE
 app.put('/tasks/:id', async (req, res) => {
-  const task = await Task.findByIdAndUpdate(req.params.id, req.body, { new: true });
+  const task = await Task.findByIdAndUpdate(req.params.id, req.body, { returnDocument: 'after' });
   res.json(task);
 });
 
