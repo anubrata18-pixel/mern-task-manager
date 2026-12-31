@@ -8,9 +8,20 @@ A full-stack task management application built using the MERN stack (MongoDB, Ex
 - View all tasks.
 - Mark tasks as completed.
 - Filter tasks by All, Active, and Completed.
-- Delete tasks.
+- Edit and delete tasks.
 - Store tasks in MongoDB.
 - Preserve tasks after browser refresh and backend restart.
+- Validate task titles on the backend (required, trimmed, maximum 100 characters).
+
+## Screenshots
+
+### Landing Page
+
+![MERN Task Manager Landing Page](screenshots/landing-page.png)
+
+### Task Dashboard
+
+![MERN Task Manager Dashboard](screenshots/dashboard.png)
 
 ## Technologies Used
 
@@ -26,6 +37,9 @@ A full-stack task management application built using the MERN stack (MongoDB, Ex
 ```text
 mern-task-manager/
 ├── client/
+├── screenshots/
+│   ├── landing-page.png
+│   └── dashboard.png
 ├── server.js
 ├── package.json
 ├── package-lock.json
