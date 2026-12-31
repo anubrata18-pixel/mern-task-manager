@@ -99,7 +99,6 @@ Make sure MongoDB is running before starting the backend.
 ## Future Improvements
 
 - User authentication
-- Better input validation
 - Automated testing
 - Task deadlines and priorities
 - Improved responsive design
