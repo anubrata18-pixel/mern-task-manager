@@ -8,11 +8,22 @@ app.use(express.json());
 
 mongoose.connect('mongodb://127.0.0.1:27017/mern-task-manager');
 
-// Model
-const Task = mongoose.model('Task', {
-  title: String,
-  completed: Boolean
+// Task Schema
+const taskSchema = new mongoose.Schema({
+  title: {
+    type: String,
+    required: true,
+    trim: true,
+    minlength: 1,
+    maxlength: 100
+  },
+  completed: {
+    type: Boolean,
+    default: false
+  }
 });
+
+const Task = mongoose.model('Task', taskSchema);
 
 // CREATE
 app.post('/tasks', async (req, res) => {
